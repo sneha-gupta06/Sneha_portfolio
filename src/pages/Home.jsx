@@ -5,7 +5,7 @@ import { FaChalkboardTeacher,
   FaBrain,
   FaCogs,
   FaTrophy } from "react-icons/fa";
-import profile from "../assets/images/raygun_profile.jpg";
+import profile from "../assets/images/raygun_profile.jpeg";
 
 function Home() {
   return (
@@ -15,19 +15,18 @@ function Home() {
       <div className="home-card">
         <img className="profile-img" src={profile} alt="Profile" />
 
-        <h1>Raygun Jose</h1>
-        <h3>Full Stack Developer & Technical Trainer</h3>
+        <h1>Sneha Gupta</h1>
+        <h3>Fullstack AI Student</h3>
 
         <p className="tagline">
-          Building scalable web, mobile & real-time systems using React,
-          Flutter & .NET technologies.
+        Engineering student passionate about learning, building, and innovating
         </p>
       </div>
 
       {/* EXPERIENCE SECTION */}
       <div className="experience-section">
 
-        <h2 className="section-title">Teaching & Training Experience</h2>
+        <h2 className="section-title"></h2>
 
         <div className="cards-grid">
 
@@ -36,7 +35,7 @@ function Home() {
               <FaChalkboardTeacher style={{ marginRight: "8px" }} />
               Role
             </h3>
-            <p>Full Stack Development Trainer (B.Tech students)</p>
+            <p>Full Stack AI student </p>
           </div>
 
           <div className="exp-card">
@@ -45,11 +44,11 @@ function Home() {
               Practical Training
             </h3>
             <ul>
-              <li>RAG (Retrieval-Augmented Generation)</li>
-              <li>Containerization Concepts</li>
-              <li>React Native Project Structure</li>
-              <li>API Integration</li>
-              <li>Selenium Automation Basics</li>
+            <li>C Programming</li>
+<li>Java Basics</li>
+<li>HTML & CSS</li>
+<li>Database Basics</li>
+<li>GitHub</li>
             </ul>
           </div>
 
@@ -60,8 +59,7 @@ function Home() {
             </h3>
             <br/>
             <p>
-              Recognized for delivering hands-on, practical training in Full Stack
-              Development, DevOps, and AI/ML for engineering students.
+            Passionate Computer Science student focused on building impactful projects and exploring  web development, and AI-driven solutions.
             </p>
           </div>
 
